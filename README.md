@@ -1,5 +1,3 @@
-*This has been done by rmandimb as a practice*
-
 # 42 Exam Rank 3
 
 My solutions for the **42 Exam Rank 3 python** exercises.
